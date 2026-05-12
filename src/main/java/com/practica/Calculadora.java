@@ -34,4 +34,8 @@ public class Calculadora {
         // TODO (practica): Añade aquí tu propio método y haz commit + push
 
     }
+
+    public String Saludar(){
+        return "Hola a todos";
+    }
 }
