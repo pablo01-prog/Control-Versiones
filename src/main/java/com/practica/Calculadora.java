@@ -31,11 +31,11 @@ public class Calculadora {
         System.out.println("Multiplicación: " + calc.multiplicar(10, 5));
         System.out.println("División:       " + calc.dividir(10, 5));
 
-        // TODO (practica): Añade aquí tu propio método y haz commit + push
+        public String Saludar(){
+            return "Saludar";
+        }
 
     }
-    public String Saludar(){
-        return "Saludar";
-    }
+
 
 }
