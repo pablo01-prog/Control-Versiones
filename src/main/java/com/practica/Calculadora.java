@@ -39,6 +39,10 @@ public class Calculadora {
             return "Adios";
         }
 
+        public String Aprobar(){
+            return "He aprobado el examen con un 10";
+        }
+
     }
 
 
