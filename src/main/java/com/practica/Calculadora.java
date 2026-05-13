@@ -35,6 +35,10 @@ public class Calculadora {
             return "Saludar";
         }
 
+        public String Despedirse(){
+            return "Adios";
+        }
+
     }
 
 
